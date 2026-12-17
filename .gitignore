@@ -1,0 +1,5 @@
+/target
+alerts.jsonl
+canaries.jsonl
+canary-linux
+canary.exe

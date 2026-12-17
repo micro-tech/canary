@@ -1,0 +1,9 @@
+[package]
+name = "canary"
+version = "0.1.0"
+edition = "2021"
+description = "Canary files that self-report when opened, plus a tiny watcher server. No dependencies."
+license = "MIT"
+
+[profile.release]
+opt-level = 2
